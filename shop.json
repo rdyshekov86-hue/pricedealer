@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "comment": "DRAFT catalog. Domains come from general knowledge and must be verified by opening each site. searchUrlTemplate is null until verified: search for a test word on the shop, copy the result URL and replace the word with {query}. 'risk' is only an estimate of how hard automated price reading may be; real feasibility is decided by tests on saved pages. Prices at grocery chains often depend on the selected store/address.",
+  "shops": [
+    {
+      "id": "wildberries",
+      "name": "Wildberries",
+      "categories": [
+        "marketplace"
+      ],
+      "domains": [
+        "wildberries.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "high",
+      "notes": "Largest marketplace; JS-heavy pages, anti-bot protection likely, prices may depend on region.",
+      "status": "draft"
+    },
+    {
+      "id": "ozon",
+      "name": "Ozon",
+      "categories": [
+        "marketplace"
+      ],
+      "domains": [
+        "ozon.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "high",
+      "notes": "Largest marketplace; JS-heavy pages, anti-bot protection likely.",
+      "status": "draft"
+    },
+    {
+      "id": "yandex-market",
+      "name": "Яндекс Маркет",
+      "categories": [
+        "marketplace"
+      ],
+      "domains": [
+        "market.yandex.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "high",
+      "notes": "Captcha on automated access is likely.",
+      "status": "draft"
+    },
+    {
+      "id": "aliexpress-ru",
+      "name": "AliExpress",
+      "categories": [
+        "marketplace"
+      ],
+      "domains": [
+        "aliexpress.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "high",
+      "notes": "JS-heavy pages.",
+      "status": "draft"
+    },
+    {
+      "id": "megamarket",
+      "name": "Мегамаркет",
+      "categories": [
+        "marketplace"
+      ],
+      "domains": [
+        "megamarket.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "high",
+      "notes": "Sales fell sharply in 2025-2026; low priority.",
+      "status": "draft"
+    },
+    {
+      "id": "dns",
+      "name": "DNS",
+      "categories": [
+        "electronics"
+      ],
+      "domains": [
+        "dns-shop.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "citilink",
+      "name": "Ситилинк",
+      "categories": [
+        "electronics"
+      ],
+      "domains": [
+        "citilink.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "mvideo",
+      "name": "М.Видео",
+      "categories": [
+        "electronics"
+      ],
+      "domains": [
+        "mvideo.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "eldorado",
+      "name": "Эльдорадо",
+      "categories": [
+        "electronics"
+      ],
+      "domains": [
+        "eldorado.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "re-store",
+      "name": "re:Store",
+      "categories": [
+        "electronics"
+      ],
+      "domains": [
+        "re-store.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "xcom-shop",
+      "name": "XCOM-SHOP",
+      "categories": [
+        "electronics"
+      ],
+      "domains": [
+        "xcom-shop.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "vseinstrumenti",
+      "name": "ВсеИнструменты.ру",
+      "categories": [
+        "diy",
+        "electronics"
+      ],
+      "domains": [
+        "vseinstrumenti.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "Top-10 of the Data Insight 2025 rating; leader in DIY.",
+      "status": "draft"
+    },
+    {
+      "id": "lamoda",
+      "name": "Lamoda",
+      "categories": [
+        "fashion"
+      ],
+      "domains": [
+        "lamoda.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "Top-10 of the Data Insight 2025 rating.",
+      "status": "draft"
+    },
+    {
+      "id": "sportmaster",
+      "name": "Спортмастер",
+      "categories": [
+        "fashion",
+        "sport"
+      ],
+      "domains": [
+        "sportmaster.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "ostin",
+      "name": "OSTIN",
+      "categories": [
+        "fashion"
+      ],
+      "domains": [
+        "ostin.com"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "gloria-jeans",
+      "name": "Gloria Jeans",
+      "categories": [
+        "fashion"
+      ],
+      "domains": [
+        "gloria-jeans.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "kari",
+      "name": "kari",
+      "categories": [
+        "fashion",
+        "shoes"
+      ],
+      "domains": [
+        "kari.com"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "detmir",
+      "name": "Детский мир",
+      "categories": [
+        "toys",
+        "kids"
+      ],
+      "domains": [
+        "detmir.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "toy-ru",
+      "name": "Toy.ru",
+      "categories": [
+        "toys"
+      ],
+      "domains": [
+        "toy.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "hamleys",
+      "name": "Hamleys",
+      "categories": [
+        "toys"
+      ],
+      "domains": [
+        "hamleys.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "vkusvill",
+      "name": "ВкусВилл",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "vkusvill.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Top-10 of the Data Insight 2025 rating. Prices may depend on the delivery address or store.",
+      "status": "draft"
+    },
+    {
+      "id": "yandex-lavka",
+      "name": "Яндекс Лавка",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "lavka.yandex.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Top-10 of the Data Insight 2025 rating. Prices depend on the address.",
+      "status": "draft"
+    },
+    {
+      "id": "samokat",
+      "name": "Самокат",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "samokat.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Prices depend on the address.",
+      "status": "draft"
+    },
+    {
+      "id": "sbermarket",
+      "name": "СберМаркет",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "sbermarket.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Prices depend on the store and address.",
+      "status": "draft"
+    },
+    {
+      "id": "perekrestok",
+      "name": "Перекрёсток",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "perekrestok.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Prices depend on the store and address.",
+      "status": "draft"
+    },
+    {
+      "id": "lenta",
+      "name": "Лента",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "lenta.com"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Prices depend on the store and address.",
+      "status": "draft"
+    },
+    {
+      "id": "magnit",
+      "name": "Магнит",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "magnit.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Prices depend on the store and address.",
+      "status": "draft"
+    },
+    {
+      "id": "pyaterochka",
+      "name": "Пятёрочка",
+      "categories": [
+        "grocery"
+      ],
+      "domains": [
+        "5ka.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "medium",
+      "notes": "Prices depend on the store and address.",
+      "status": "draft"
+    },
+    {
+      "id": "goldapple",
+      "name": "Золотое яблоко",
+      "categories": [
+        "cosmetics"
+      ],
+      "domains": [
+        "goldapple.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "Top-10 of the Data Insight 2025 rating.",
+      "status": "draft"
+    },
+    {
+      "id": "letoile",
+      "name": "Л'Этуаль",
+      "categories": [
+        "cosmetics"
+      ],
+      "domains": [
+        "letu.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "rivegauche",
+      "name": "Рив Гош",
+      "categories": [
+        "cosmetics"
+      ],
+      "domains": [
+        "rivegauche.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "podruzhka",
+      "name": "Подружка",
+      "categories": [
+        "cosmetics"
+      ],
+      "domains": [
+        "podrygka.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    },
+    {
+      "id": "ulybka-radugi",
+      "name": "Улыбка радуги",
+      "categories": [
+        "cosmetics"
+      ],
+      "domains": [
+        "r-ulybka.ru"
+      ],
+      "searchUrlTemplate": null,
+      "rules": null,
+      "risk": "unknown",
+      "notes": "",
+      "status": "draft"
+    }
+  ]
+}
